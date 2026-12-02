@@ -12,9 +12,9 @@ export default function AboutPage() {
       <div className="max-w-7xl mx-auto px-6">
         {/* Story Section */}
         <div className="flex flex-col lg:flex-row items-start gap-16 lg:gap-24 mb-24 md:mb-32">
-          
+
           {/* Left Text Content */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
@@ -31,7 +31,7 @@ export default function AboutPage() {
               <p>{t.aboutPage.storyP4}</p>
               <p>{t.aboutPage.storyP5}</p>
               <p>{t.aboutPage.storyP6}</p>
-              
+
               <div className="pt-4 font-medium text-primary">
                 <p>{t.aboutPage.storyHighlight1}</p>
                 <p className="mt-2 text-xl font-serif text-secondary">{t.aboutPage.storyHighlight2}</p>
@@ -48,9 +48,9 @@ export default function AboutPage() {
               transition={{ duration: 0.8, delay: 0.2 }}
               className="w-full max-w-md aspect-[4/5] bg-[#F2F0EB] rounded-md shadow-2xl z-10 overflow-hidden group relative"
             >
-              <Image 
+              <Image
                 src="/images/friends_back.jpg"
-                alt="Three friends from behind overlooking the horizon"
+                alt="Two friends from behind overlooking the horizon"
                 fill
                 quality={100}
                 className="object-cover group-hover:scale-105 transition-transform duration-700"
@@ -58,7 +58,7 @@ export default function AboutPage() {
               />
             </motion.div>
           </div>
-          
+
         </div>
 
         {/* Values Grid */}
@@ -92,11 +92,11 @@ export default function AboutPage() {
             <h2 className="text-primary text-4xl font-serif mb-6">{t.exportProcess.title}</h2>
             <div className="w-16 h-1 bg-secondary mx-auto"></div>
           </div>
-          
+
           <div className="relative">
             {/* Connecting Line (Desktop) */}
             <div className="hidden md:block absolute top-12 left-[10%] right-[10%] h-[2px] bg-gray-200 z-0"></div>
-            
+
             <div className="grid grid-cols-1 md:grid-cols-5 gap-8 relative z-10">
               {[
                 { icon: Search, title: t.exportProcess.step1, step: "01" },
@@ -105,7 +105,7 @@ export default function AboutPage() {
                 { icon: FileText, title: t.exportProcess.step4, step: "04" },
                 { icon: Globe, title: t.exportProcess.step5, step: "05" },
               ].map((item, index) => (
-                <motion.div 
+                <motion.div
                   key={index}
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}

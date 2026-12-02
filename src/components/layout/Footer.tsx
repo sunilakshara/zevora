@@ -60,7 +60,6 @@ export default function Footer() {
               <div className="flex flex-col gap-1">
                 <div>India (WhatsApp): +91 9544433282</div>
                 <div>France (WhatsApp): +33 745651608</div>
-                <div>France (WhatsApp): +33 780867167</div>
               </div>
             </li>
             <li className="flex gap-2 pt-4">
