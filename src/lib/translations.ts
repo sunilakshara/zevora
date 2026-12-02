@@ -395,7 +395,7 @@ export const translations: Record<Locale, Translations> = {
     aboutPage: {
       storyTitle: "Two friends. One journey. One idea.",
       storyP1: "In 2018, two friends, Dinu and Akarsh met for the first time when they joined college to pursue their BTech. What started as a college friendship slowly grew into something much bigger, a shared ambition to build something of their own.",
-      storyP2: "Over the years, each of them followed their own path, gaining different experiences, perspectives and a better understanding of the world around them. One of them built experience in the Food & Beverage industry, discovering the world of quality products, sourcing, hospitality and international markets.",
+      storyP2: "Over the years, each of them followed their own path, gaining different experiences, perspectives and a better understanding of the world around them.",
       storyP3: "The idea began to take shape through conversations about food, about businesses, about opportunities, and about how great products could find their way to the right people and places.",
       storyP4: "What began as two friends with different experiences became two friends with one common vision: to create a company that connects people, products and opportunities across borders.",
       storyP5: "In 2026, that vision became Zevora Groupe.",
@@ -851,7 +851,7 @@ export const translations: Record<Locale, Translations> = {
     aboutPage: {
       storyTitle: "Deux amis. Un voyage. Une idée.",
       storyP1: "En 2018, deux amis, Dinu et Akarsh se sont rencontrés pour la première fois lorsqu'ils ont rejoint l'université pour poursuivre leur BTech. Ce qui a commencé comme une amitié universitaire s'est lentement transformé en quelque chose de bien plus grand — une ambition partagée de construire quelque chose par eux-mêmes.",
-      storyP2: "Au fil des années, chacun d'eux a suivi sa propre voie, acquérant différentes expériences, perspectives et une meilleure compréhension du monde qui les entoure. L'un d'eux a acquis de l'expérience dans l'industrie de la restauration, découvrant le monde des produits de qualité, de l'approvisionnement, de l'hospitalité et des marchés internationaux.",
+      storyP2: "Au fil des années, chacun d'eux a suivi sa propre voie, acquérant différentes expériences, perspectives et une meilleure compréhension du monde qui les entoure.",
       storyP3: "L'idée a commencé à prendre forme à travers des conversations sur l'alimentation, les entreprises, les opportunités, et sur la façon dont de bons produits pourraient trouver leur chemin vers les bonnes personnes et les bons endroits.",
       storyP4: "Ce qui a commencé comme deux amis avec des expériences différentes est devenu deux amis avec une vision commune : créer une entreprise qui relie les gens, les produits et les opportunités à travers les frontières.",
       storyP5: "En 2026, cette vision est devenue Zevora Groupe.",
